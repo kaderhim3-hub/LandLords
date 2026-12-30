@@ -1,1 +1,10 @@
+export const ROBLOX_GROUP_ID = 'YOUR_GROUP_ID';
 
+export const RANKBINDS = {
+    255: 'DISCORD_ROLE_ID',
+    200: 'DISCORD_ROLE_ID',
+    180: 'DISCORD_ROLE_ID',
+    150: 'DISCORD_ROLE_ID',
+    100: 'DISCORD_ROLE_ID',
+    50: 'DISCORD_ROLE_ID'
+};
