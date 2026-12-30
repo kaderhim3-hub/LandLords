@@ -1,4 +1,4 @@
-export const ROBLOX_GROUP_ID = 'YOUR_GROUP_ID';
+export const ROBLOX_GROUP_ID = '5855434';
 
 export const RANKBINDS = {
     255: 'DISCORD_ROLE_ID',
